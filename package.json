@@ -1,0 +1,18 @@
+{
+  "name": "mernbackend",
+  "version": "1.0.0",
+  "description": "backend with afzaal",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "js",
+    "backend"
+  ],
+  "author": "afzaal",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.2"
+  }
+}
